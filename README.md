@@ -28,7 +28,7 @@ Trois choses passent par Internet, et tu peux les refuser : la recherche de mise
 
 ## Signaler une erreur
 
-Raconte-la sur la [page des signalements](https://github.com/Foxi6/cadence-versions/issues). Il faut un compte GitHub, gratuit. Le message est public : n'y mets rien de personnel.
+[Ouvre un message à compléter](https://github.com/Foxi6/cadence-versions/issues/new?title=Erreur%20dans%20Cadence&body=%3C%21--%20Compl%C3%A8te%20ci-dessous%2C%20puis%20envoie%20avec%20le%20bouton%20vert.%20Tout%20le%20monde%20peut%20lire%20ce%20message%20%3A%20n%27y%20mets%20rien%20de%20personnel.%20--%3E%0A%0A%2A%2AO%C3%B9%20est%20l%27erreur%20%3F%2A%2A%20%28l%27%C3%A9cran%20de%20l%27app%2C%20ou%20la%20page%20du%20site%29%0A%0A%0A%2A%2AQu%27est-ce%20qui%20ne%20va%20pas%20%3F%2A%2A%0A%0A%0A%2A%2ATa%20version%20de%20Cadence%2A%2A%20%28Param%C3%A8tres%2C%20puis%20%C3%80%20propos%20de%20Cadence%29%0A%0A), puis envoie-le : il faut un compte GitHub, gratuit. Le message est public : n'y mets rien de personnel.
 
 ## Sources
 
